@@ -6,7 +6,7 @@ Submit at https://grok-bot.directory (sign in with X, GitHub or Google). Listing
 
 Two ways in; use the repo once it is public, because the repo carries the four skills next to the server.
 
-**Option A, repository (preferred):** Submit an app > Repository > `https://github.com/nirholas/grok-bot-3d-studio`. The directory reads `.cursor-plugin/plugin.json`, `.mcp.json` and `skills/*/SKILL.md` and fills in the name, description, logo and parts.
+**Option A, repository (preferred):** Submit an app > Repository > `https://github.com/nirholas/three-ws-3d-studio`. The directory reads `.cursor-plugin/plugin.json`, `.mcp.json` and `skills/*/SKILL.md` and fills in the name, description, logo and parts.
 
 **Option B, remote server:** Submit an app > Remote server.
 
