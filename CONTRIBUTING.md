@@ -40,4 +40,4 @@ Open an issue with the client you used (Grok Bot, Grok Build, Cursor or another 
 tool that failed and the `reason` it returned. Remove links with signatures and any keys first. For security
 problems, follow [SECURITY.md](SECURITY.md) instead.
 
-By contributing, you agree that your contributions are licensed under the [MIT License](LICENSE).
+By contributing, you agree that your contributions are licensed under the [Apache License 2.0](LICENSE).

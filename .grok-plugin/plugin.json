@@ -6,7 +6,7 @@
 	"author": { "name": "three.ws", "url": "https://three.ws" },
 	"homepage": "https://three.ws/docs/grok-bot-3d-studio",
 	"repository": "https://github.com/nirholas/grok-bot-3d-studio",
-	"license": "MIT",
+	"license": "Apache-2.0",
 	"keywords": ["three-ws", "3d-studio", "three.ws 3d", "glb", "ar"],
 	"logo": "assets/logo.png",
 	"mcpServers": "./.mcp.json",

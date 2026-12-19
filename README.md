@@ -1,6 +1,6 @@
 # three.ws 3D Studio: Text, Photo and Sketch to 3D Models for Grok Bot, Cursor and Any MCP Client
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
 [![MCP server](https://img.shields.io/badge/MCP-remote%20HTTPS%20%2B%20OAuth%202.1-5A45FF)](.mcp.json)
 [![Plugin: Grok Build and Cursor](https://img.shields.io/badge/plugin-Grok%20Build%20%7C%20Cursor-black)](.cursor-plugin/plugin.json)
 [![Node.js scripts](https://img.shields.io/badge/scripts-Node.js-339933?logo=node.js&logoColor=white)](scripts/)
@@ -304,4 +304,4 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). To
 
 ## License
 
-MIT. Copyright (c) 2026 three.ws. See [LICENSE](LICENSE).
+Apache-2.0. Copyright (c) 2026 three.ws. See [LICENSE](LICENSE).

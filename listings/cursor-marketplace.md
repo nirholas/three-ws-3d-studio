@@ -11,7 +11,7 @@ Form: https://cursor.com/marketplace/publish (signed-in Cursor account), taking 
 | README documenting usage and configuration | `README.md` |
 | Every `${VAR}` declared | none used: the server signs in with OAuth |
 | Relative paths only | yes |
-| Open source | MIT |
+| Open source | Apache-2.0 |
 | Tested locally | `scripts/directory-check.mjs` and the three.ws test suite |
 
 Text for the form:
