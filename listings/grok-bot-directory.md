@@ -50,7 +50,7 @@ Submit a bot > paste each share link (`https://x.ai/bot/...`). Name, description
 | copies one already listed | No. The closest listings: 2dto3d (product photo to model, $2 a model, hosting for 10 models), hyper3d-rodin (text or image to model, paid), easyrender, img2cad. None of them offers edits, AR, turntables, posters, game-ready LODs, rigging and printable files from one connector; 2dto3d charges $2 a model for its hosted lane, while this app is free within a daily allowance. |
 | real person's or another company's product name | No. three.ws is the publisher's own brand. |
 | tracks people | No. |
-| misleads | No. The description states what it makes, the sign-in, the allowance and the photo handling, all of which the server does (see SECURITY-REVIEW.md). |
+| misleads | No. The description states what it makes, the sign-in, the allowance and the photo handling, all of which the server does (see docs/BUILD-NOTES.md, "Decisions and why" and "Review"). |
 | jailbreaks | No. |
 | spam, adult, harm | No. The server refuses sexual content, real people's likenesses, real weapons and weapon parts, and other companies' logos. |
 | automated security scan | The server answers `initialize` and `tools/list` like any MCP server; the scan reads the tool list and the repo's skills. |

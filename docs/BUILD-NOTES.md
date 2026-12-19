@@ -130,7 +130,7 @@ Four passes on 2026-12-19; every verified finding was fixed.
 3. **Security pass on the fixes**: 7 findings, fixed in db7777d1. Refunds triggered by a status-check hiccup or outside the charge window; lineage overwritable across workspaces and bypassable with a query string; a failed upload delete dropped from the sweep; a preview copy cleared before deletion; `not_printable` refunded after a repair ran; turntable renders shared across workspaces; object keys in logs.
 4. **Security review of the whole server diff** (31 files at db7777d1 against the commit before the lane): no finding at high confidence. Checked: workspace isolation (signed job handles bound to the workspace, per-workspace storage keys, per-account idempotency and lineage, owner-filtered SQL and photo deletion), OAuth audience and scope binding, the origin of internal calls, SSRF (the URL guard plus re-validation in every downstream fetcher), the ffmpeg arguments, the `ar_link` embed snippet, and error and log leakage. Noted below the bar: a connector key is not checked against OAuth write scopes (the existing studio behaviour, own account only), and the print check judges a re-hosted model by its title.
 
-See [SECURITY-REVIEW.md](../SECURITY-REVIEW.md) for the threat model and the audits.
+To report a security problem, see [SECURITY.md](../SECURITY.md).
 
 ## Live run of the bot templates (2026-12-19)
 
