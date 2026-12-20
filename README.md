@@ -65,14 +65,25 @@ it are real studio output (see [demo/README.md](demo/README.md)).
 
 ## Connect
 
+**Claude Code:**
+
+```bash
+claude mcp add --transport http three-ws-3d-studio "https://three.ws/api/mcp-studio/teams?auth=oauth"
+```
+
+Then run `/mcp` in Claude Code, pick `three-ws-3d-studio` and choose Authenticate. The browser opens the three.ws
+sign-in; a three.ws account is free.
+
 **Grok Bot:** Connect apps > Add a custom connector > Name `three-ws-3d-studio`, Type Remote HTTPS, Server URL
 `https://three.ws/api/mcp-studio/teams?auth=oauth`, no headers, OAuth Client ID empty. Sign in with a free
 three.ws account. Then add the skills from this repo.
 
 **Cursor or Grok Build:** install this repository as a plugin; it brings the server and the skills.
 
-**Any MCP client:** `https://three.ws/api/mcp-studio/teams` with a three.ws connector key as
-`Authorization: Bearer`, or the `?auth=oauth` URL for OAuth 2.1 (dynamic client registration, PKCE).
+**Any MCP client:** the `?auth=oauth` URL for OAuth 2.1 (dynamic client registration, PKCE), or
+`https://three.ws/api/mcp-studio/teams` with a three.ws connector key sent as `Authorization: Bearer <key>`. To
+get a key, open https://three.ws/dashboard/api and create one with the key type "For an AI agent". A connector
+key can never spend.
 
 The same server entry is in [`.mcp.json`](.mcp.json):
 
@@ -86,6 +97,13 @@ The same server entry is in [`.mcp.json`](.mcp.json):
   }
 }
 ```
+
+**Signing in.** The `?auth=oauth` address is the connector's server URL, not a page to open in a browser. The page
+for people, with the sign-in steps for each client, is https://three.ws/api/mcp-studio/teams?connect. When a tool
+answers `sign_in_required`, the agent gives the person that page. A three.ws account is free.
+
+Making a new model needs a free account; the free "draft" tier is the one to suggest by default. Until then, the
+ready-made catalog (about 1,300 items: props are CC0, characters are Mixamo-licensed) works.
 
 Then ask, for example: "Make a 3D model of a matte black water bottle with a bamboo lid and give me an AR link."
 
@@ -275,9 +293,11 @@ link back in the thread. A public https link to the photo works too.
 Yes. Describe the object, or attach a sketch with a short description. Generated models are concept geometry,
 not engineering CAD, so they have no tolerances.
 
-**Can I use it in Cursor, Grok Build or another MCP client?**
-In Cursor and Grok Build, install this repository as a plugin. Any other client that supports remote MCP servers
+**Can I use it in Claude Code, Cursor, Grok Build or another MCP client?**
+In Claude Code, add the server with `claude mcp add` and authenticate from `/mcp` (see [Connect](#connect)). In
+Cursor and Grok Build, install this repository as a plugin. Any other client that supports remote MCP servers
 over HTTPS can connect to `https://three.ws/api/mcp-studio/teams` with OAuth 2.1 or a three.ws connector key.
+The sign-in steps for each client are at https://three.ws/api/mcp-studio/teams?connect.
 
 **How much does it cost?**
 Nothing. You sign in with a free three.ws account, and each workspace gets a daily allowance: 25 new or
